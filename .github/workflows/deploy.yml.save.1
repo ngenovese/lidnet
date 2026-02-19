@@ -1,0 +1,22 @@
+name: Deploy Zensical Site
+on:
+  push:
+    branches:
+      - main  # Déclenche le déploiement à chaque push sur main
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+
+      - name: Install Zensical
+        run: pip install zensical
+
+      - name: Build and Deploy
+        run: zensical gh-deploy --force
