@@ -1,3 +1,24 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+      <url>
+        <loc>https://ngenovese.github.io/lidnet/</loc>
+      </url>
+      <url>
+        <loc>https://ngenovese.github.io/lidnet/BTS%20CIEL%20IR/1CIEL/test/</loc>
+      </url>
+      <url>
+        <loc>https://ngenovese.github.io/lidnet/BTS%20CIEL%20IR/1CIEL/testtte/</loc>
+      </url>
+      <url>
+        <loc>https://ngenovese.github.io/lidnet/about/exemple/</loc>
+      </url>
+      <url>
+        <loc>https://ngenovese.github.io/lidnet/about/exemple2/</loc>
+      </url>
+      <url>
+        <loc>https://ngenovese.github.io/lidnet/autre/exemple3/</loc>
+      </url>
+      <url>
+        <loc>https://ngenovese.github.io/lidnet/autre/exemple4/</loc>
+      </url>
 </urlset>
