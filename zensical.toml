@@ -4,6 +4,134 @@ site_description = "Site d'informatique de M. GENOVESE"
 site_author = "ngenovese"
 site_url = "https://ngenovese.github.io/lidnet/"
 
+nav = [
+    { "Accueil" = [
+        { "Accueil" = "index.md" },
+        { "BTS CIEL IR" = "ciel.md" }
+    ]},
+
+    { "1CIELIR" = [
+        { "Réseaux Informatiques" = [
+            { "Données numériques et réseaux locaux" = [
+                { "Adressage IPv4" = "1CIEL/rzo/r01.md" },
+                { "Adressage IPv4" = "1CIEL/rzo/rtp01.md" },
+                { "Réseaux locaux" = "1CIEL/rzo/r02.md" },
+                { "Réseaux locaux" = "1CIEL/rzo/rtp02.md" },
+                { "Topologies réseaux" = "1CIEL/rzo/r03.md" },
+                { "Topologies réseaux" = "1CIEL/rzo/rtp03.md" },
+                { "Supports de transmission" = "1CIEL/rzo/r04.md" },
+                { "Supports de transmission" = "1CIEL/rzo/rtp04.md" }
+            ]},
+            { "Fondamentaux des réseaux" = [
+                { "Modèle OSI" = "1CIEL/rzo/r05.md" },
+                { "Modèle OSI" = "1CIEL/rzo/rtp05.md" },
+                { "Modèle TCP/IP" = "1CIEL/rzo/r06.md" },
+                { "Modèle TCP/IP" = "1CIEL/rzo/rtp06.md" },
+                { "Routage et ARP" = "1CIEL/rzo/r07.md" },
+                { "Routage et ARP" = "1CIEL/rzo/rtp07.md" },
+                { "Encapsulation" = "1CIEL/rzo/r08.md" },
+                { "Encapsulation" = "1CIEL/rzo/rtp08.md" }
+            ]},
+            { "Configuration textuelle et dynamique" = [
+                { "Interface en ligne de commande" = "1CIEL/rzo/r09.md" },
+                { "Interface en ligne de commande" = "1CIEL/rzo/rtp09.md" },
+                { "Adressage dynamique" = "1CIEL/rzo/r10.md" },
+                { "Adressage dynamique" = "1CIEL/rzo/rtp10.md" },
+                { "Routage dynamique" = "1CIEL/rzo/r11.md" },
+                { "Routage dynamique" = "1CIEL/rzo/rtp11.md" }
+            ]},
+            { "Segmentation et commutation" = [
+                { "VLAN" = "1CIEL/rzo/r12.md" },
+                { "VLAN" = "1CIEL/rzo/rtp12.md" },
+                { "Routage inter VLAN" = "1CIEL/rzo/r13.md" },
+                { "Routage inter VLAN" = "1CIEL/rzo/rtp13.md" },
+                { "WLAN" = "1CIEL/rzo/r14.md" },
+                { "WLAN" = "1CIEL/rzo/rtp14.md" }
+            ]},
+            { "Ouverture vers internet" = [
+                { "NAT et PAT" = "1CIEL/rzo/r15.md" },
+                { "NAT et PAT" = "1CIEL/rzo/rtp15.md" },
+                { "DNS et HTTP" = "1CIEL/rzo/r16.md" },
+                { "DNS et HTTP" = "1CIEL/rzo/rtp16.md" },
+                { "TCP et UDP" = "1CIEL/rzo/r17.md" },
+                { "TCP et UDP" = "1CIEL/rzo/rtp17.md" },
+                { "SMTP" = "1CIEL/rzo/r18.md" },
+                { "SMTP" = "1CIEL/rzo/rtp18.md" }
+            ]},
+            { "Pour aller plus loin" = [
+                { "Analyse réseau" = "1CIEL/rzo/rtp19.md" },
+                { "Packet Tracer Championship" = "1CIEL/rzo/rtp20.md" }
+            ]}
+        ]},
+        { "Cybersécurité" = [
+            { "Enjeux, législation et vocabulaire" = [
+                { "Aperçu de la cybersécurité" = "1CIEL/cyber/c01.md" },
+                { "Enjeux et cadre légal" = "1CIEL/cyber/c02.md" },
+                { "Menaces" = "1CIEL/cyber/c03.md" }
+            ]},
+            { "Authentification et contrôle d'accès" = [
+                { "Attaque par dictionnaire" = "1CIEL/cyber/c04.md" },
+                { "Force des mots de passes" = "1CIEL/cyber/c05.md" },
+                { "Gestionnaire de mots de passe" = "1CIEL/cyber/c06.md" }
+            ]},
+            { "Cryptographie" = "1CIEL/cyber/c07.md" },
+            { "Analyse de risque et audit" = [
+                { "EBIOS" = "1CIEL/cyber/c08.md" },
+                { "Audit d'entreprise" = "1CIEL/cyber/c09.md" }
+            ]},
+            { "Failles et vulnérabilités" = [
+                { "Vulnérabilités courantes" = "1CIEL/cyber/c10.md" },
+                { "Nmap" = "1CIEL/cyber/c11.md" },
+                { "Sécurité Wifi" = "1CIEL/cyber/c12.md" }
+            ]},
+            { "Supervision, journalisation et réponse à incident" = [
+                { "Journaux système" = "1CIEL/cyber/c13.md" },
+                { "Supervision" = "1CIEL/cyber/c14.md" },
+                { "Réponse à incident" = "1CIEL/cyber/c15.md" }
+            ]}
+        ]}
+    ]},
+
+    { "2CIELIR" = [
+        { "Réseaux&Cyber" = [
+            { "Introduction" = [
+                { "Administration distante" = "2CIEL/r01.md" },
+                { "Telnet et SSH" = "2CIEL/rtp01.md" },
+                { "Redirection de ports" = "2CIEL/r02.md" },
+                { "Redirection de ports" = "2CIEL/rtp02.md" }
+            ]},
+            { "Adressage IPv6" = [
+                { "Adressage IPv6" = "2CIEL/r03.md" },
+                { "Adressage IPv6 pt.1" = "2CIEL/rtp03" },
+                { "Exercices d'adressage IPv6" = "2CIEL/r04" },
+                { "Adressage IPv6 pt.2" = "2CIEL/rtp04.md" }
+            ]},
+            { "VPN" = [
+                { "VPN" = "2CIEL/r05.md" },
+                { "VPN IPsec" = "2CIEL/r05.md" },
+                { "Decouverte sujet BTS" = "2CIEL/hsbts1.md" },
+                { "VPN routeur Omada" = "2CIEL/rtp05.2.md" }
+            ]},
+            { "Pare-feux physiques" = [
+                { "Pare-feux" = "2CIEL/r06.md" },
+                { "Pare-feu ASA" = "2CIEL/rtp06.md" },
+                { "Pare-feu Stormshield" = "2CIEL/rtp06.2.md" }
+            ]},
+            { "Service d'annuaire" = [
+                { "LDAP" = "2CIEL/r08.md" },
+                { "OpenLDAP" = "2CIEL/rtp08.md" },
+                { "Active Directory" = "2CIEL/r09.md" },
+                { "Active Directory" = "2CIEL/rtp09.md" }
+            ]},
+            { "Pour aller plus loin" = [
+                { "Vidéo Surveillance" = "2CIEL/rtp10.md" }
+            ]}
+        ]}
+    ]},
+    { "Tutoriels" = "collaboratif.md" },
+    { "À propos" = "about.md" }
+]
+
 [project.theme]
 favicon = "images/favicon.png"
 language = "fr"
@@ -27,14 +155,19 @@ features = [
 ]
 
 [[project.theme.palette]]
+scheme = "slate"
+primary = "light-green"  # Couleur de la barre de navigation
+accent = "light-green"   # Couleur des liens et boutons
+toggle.icon = "lucide/moon"
+toggle.name = "Mode clair"
+
+[[project.theme.palette]]
 scheme = "default"
+primary = "light-green"  # Couleur de la barre de navigation
+accent = "light-green"   # Couleur des liens et boutons
 toggle.icon = "lucide/sun"
 toggle.name = "Mode sombre"
 
-[[project.theme.palette]]
-scheme = "slate"
-toggle.icon = "lucide/moon"
-toggle.name = "Mode clair"
 
 [project.theme.font]
 text = "Ubuntu"
